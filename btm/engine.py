@@ -26,6 +26,14 @@ STOP = {
 CONTAINMENT = {"has", "include", "includes", "incorporates", "presents"}
 PLURAL_SUBJECTS = {"Character Roles", "Costumes", "Performance Techniques", "Stories & Performances", "Traditional Instruments"}
 COLORS = {"Red", "Black", "White", "Blue"}
+GREETINGS = {
+    "hi": "Hi!",
+    "hello": "Hello!",
+    "hey": "Hey!",
+    "good morning": "Good morning!",
+    "good afternoon": "Good afternoon!",
+    "good evening": "Good evening!",
+}
 INSTRUMENT_CATEGORIES = {"Bowed String Instrument", "Plucked String Instrument", "Wind Instrument"}
 
 
@@ -228,9 +236,13 @@ class Engine:
         if not question:
             return self._abstain("The question is empty.", 0.0, [])
 
+        qn = normalise(question)
+        if greeting := GREETINGS.get(qn):
+            return self._answer(f"{greeting} What would you like to know about Chinese opera?", 1.0,
+                                "greeting", [], [], False)
+
         candidates = self._entity_candidates(question)
         explicit = [x for x in candidates if x[1] >= 0.72]
-        qn = normalise(question)
         contextual = False
         if not explicit and self.context.last_entities and re.search(r"\b(it|that|those|them|what about|and)\b", qn):
             explicit = [(self.context.last_entities[0], 0.66, "conversation context")]

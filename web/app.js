@@ -2,6 +2,9 @@ const messages = document.querySelector('#messages');
 const form = document.querySelector('#ask');
 const input = document.querySelector('#question');
 const buttons = document.querySelectorAll('button');
+const hour = new Date().getHours();
+const greeting = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
+document.querySelector('#welcome').textContent = `${greeting}! What would you like to know about Chinese opera?`;
 
 function appendMessage(text, speaker) {
   const article = document.createElement('article');

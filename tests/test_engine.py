@@ -52,6 +52,17 @@ class EngineTests(unittest.TestCase):
         self.assertTrue(second["context_used"])
         self.assertEqual(first["answer"], second["answer"])
 
+    def test_greetings_reply_without_evidence_or_losing_context(self):
+        self.engine.ask("What does black symbolize?")
+        for greeting in ("Hi!", "Good morning!", "Good afternoon!", "Good evening!"):
+            with self.subTest(greeting=greeting):
+                result = self.engine.ask(greeting)
+                self.assertTrue(result["answer"].startswith(greeting))
+                self.assertEqual("greeting", result["method"])
+                self.assertEqual([], result["provenance"])
+        self.assertTrue(self.engine.ask("What about it?")["context_used"])
+        self.assertIn("loyalty", self.engine.ask("Hi, what does red symbolize?")["answer"])
+
     def test_unsupported_question_abstains(self):
         result = self.engine.ask("What is the orbital speed of Neptune?")
         self.assertTrue(result["abstained"])
