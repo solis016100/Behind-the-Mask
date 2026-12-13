@@ -1,3 +1,4 @@
+from hashlib import sha256
 import json
 from pathlib import Path
 import subprocess
@@ -8,7 +9,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from http.server import ThreadingHTTPServer
 
-from btm.server import Handler
+from btm.server import Handler, WEB
 
 
 class ApiIntegrationTests(unittest.TestCase):
@@ -57,14 +58,19 @@ class ApiIntegrationTests(unittest.TestCase):
     def test_ui_assets_serve(self):
         with urlopen(self.base + "/", timeout=3) as response:
             html = response.read().decode()
+            self.assertEqual("no-store", response.headers.get("Cache-Control"))
         self.assertIn("Behind the Mask", html)
-        self.assertIn("app.js", html)
         self.assertIn('id="ask"', html)
         for removed in ("fully offline", "data-tab=", 'id="knowledge"', 'id="about"', "No external API"):
             self.assertNotIn(removed, html)
-        with urlopen(self.base + "/app.js", timeout=3) as response:
-            script = response.read().decode()
-        self.assertNotIn("reply.confidence", script)
+        for asset in ("app.js", "styles.css"):
+            contents = (WEB / asset).read_bytes()
+            digest = sha256(contents).hexdigest()[:16]
+            url = f"{asset}?v={digest}"
+            self.assertIn(f'"{url}"', html)
+            with urlopen(self.base + "/" + url, timeout=3) as response:
+                self.assertEqual(contents, response.read())
+        self.assertNotIn(b"reply.confidence", (WEB / "app.js").read_bytes())
 
     def test_cli_emits_utf8_json(self):
         root = Path(__file__).resolve().parents[1]

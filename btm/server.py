@@ -2,10 +2,11 @@
 from __future__ import annotations
 
 import argparse
+from hashlib import sha256
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from io import BytesIO
 import json
-from pathlib import Path
 from urllib.parse import urlparse
 
 from .engine import Engine, ROOT
@@ -14,11 +15,30 @@ from .engine import Engine, ROOT
 WEB = ROOT / "web"
 
 
+def versioned_index() -> bytes:
+    html = (WEB / "index.html").read_text(encoding="utf-8")
+    for asset in ("app.js", "styles.css"):
+        digest = sha256((WEB / asset).read_bytes()).hexdigest()[:16]
+        html = html.replace(f'"{asset}"', f'"{asset}?v={digest}"')
+    return html.encode("utf-8")
+
+
 class Handler(SimpleHTTPRequestHandler):
     engine = Engine()
+    index = versioned_index()
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(WEB), **kwargs)
+
+    def send_head(self):
+        if urlparse(self.path).path not in ("/", "/index.html"):
+            return super().send_head()
+        self.send_response(HTTPStatus.OK)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(self.index)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        return BytesIO(self.index)
 
     def _json(self, payload, status=HTTPStatus.OK):
         data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
