@@ -2,9 +2,14 @@ const messages = document.querySelector('#messages');
 const form = document.querySelector('#ask');
 const input = document.querySelector('#question');
 const buttons = document.querySelectorAll('button');
-const hour = new Date().getHours();
-const greeting = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
-document.querySelector('#welcome').textContent = `${greeting}! What would you like to know about Chinese opera?`;
+
+function localGreeting() {
+  const hour = new Date().getHours();
+  const greeting = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
+  return `${greeting}! What would you like to know about Chinese opera?`;
+}
+
+document.querySelector('#welcome').textContent = localGreeting();
 
 function appendMessage(text, speaker) {
   const article = document.createElement('article');
@@ -19,6 +24,11 @@ function appendMessage(text, speaker) {
 
 async function ask(question) {
   appendMessage(question, 'user');
+  if (/^(hi|hello|hey)[\s!.?]*$/i.test(question)) {
+    appendMessage(localGreeting(), 'ai');
+    messages.scrollTop = messages.scrollHeight;
+    return;
+  }
   messages.scrollTop = messages.scrollHeight;
   buttons.forEach(button => { button.disabled = true; });
   try {
