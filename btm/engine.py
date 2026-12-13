@@ -46,17 +46,17 @@ def describe_facts(facts: list[dict[str, Any]]) -> str:
     sentences = []
     for (subject, predicate, _layer), objects in groups.items():
         if predicate == "symbolizes" and subject in COLORS:
-            sentences.append(f"In the diagram, {subject.lower()} facial makeup symbolizes {natural_list([obj.lower() for obj in objects])}.")
+            sentences.append(f"{subject} facial makeup symbolizes {natural_list([obj.lower() for obj in objects])}.")
             continue
         if predicate == "include" and subject not in PLURAL_SUBJECTS:
             predicate = "includes"
         if predicate == "has" and subject in PLURAL_SUBJECTS:
             predicate = "have"
         if predicate == "uses colour":
-            sentences.append(f"The diagram shows {subject.lower()} in {natural_list([obj.lower() for obj in objects])}.")
+            sentences.append(f"{subject} uses colors such as {natural_list([obj.lower() for obj in objects])}.")
             continue
         if subject == "Opera Type":
-            subject, predicate = "The opera types shown in the diagram", "include"
+            subject, predicate = "Chinese opera styles", "include"
         if subject in INSTRUMENT_CATEGORIES:
             subject = f"The {subject} category"
         if predicate == "uses" and objects == ["Percussion"]:
@@ -263,7 +263,7 @@ class Engine:
                         steps = [self.edges_by_id[edge_id] for edge_id in views[0]["support"]]
                         top, item = views[0]["subject"], views[0]["object"]
                         parent = self.nodes[steps[-1]["source"]]["label"]
-                        answer = f"The diagram groups {item} under {top}. "
+                        answer = f"{item} falls under {top}. "
                         answer += f"Its immediate category is {parent}."
                         if len(steps) == 3:
                             branch = self.nodes[steps[0]["target"]]["label"]
@@ -307,7 +307,7 @@ class Engine:
                 certainty = min(0.98, max(x[1] for x in explicit) if explicit else 0.66)
                 if facts is incoming and all(e["predicate_key"] in CONTAINMENT for e in facts[:8]):
                     parents = natural_list([view["subject"] for view in views])
-                    answer = f"The diagram lists {focus_name} under {parents}."
+                    answer = f"{focus_name} falls under {parents}."
                 else:
                     answer = describe_facts(views)
                 context_id = None

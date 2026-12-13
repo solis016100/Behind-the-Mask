@@ -44,7 +44,7 @@ class ApiIntegrationTests(unittest.TestCase):
         request = Request(self.base + "/api/ask", data=json.dumps({"question": "What does blue symbolize?"}).encode(), headers={"Content-Type": "application/json"}, method="POST")
         with urlopen(request, timeout=3) as response:
             data = json.load(response)
-        self.assertTrue(data["answer"].startswith("In the diagram, blue facial makeup symbolizes cruelty and violence."))
+        self.assertTrue(data["answer"].startswith("Blue facial makeup symbolizes cruelty and violence."))
         self.assertIn("personality and social identity", data["answer"])
         self.assertEqual({"diagram", "supplementary"}, {fact["layer"] for fact in data["provenance"]})
 

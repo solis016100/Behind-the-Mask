@@ -10,7 +10,7 @@ class EngineTests(unittest.TestCase):
     def test_direct_symbolism_with_exact_provenance(self):
         result = self.engine.ask("What does red symbolize?")
         self.assertFalse(result["abstained"])
-        self.assertTrue(result["answer"].startswith("In the diagram, red facial makeup symbolizes loyalty and bravery."))
+        self.assertTrue(result["answer"].startswith("Red facial makeup symbolizes loyalty and bravery."))
         self.assertIn("personality and social identity", result["answer"])
         diagram = [fact for fact in result["provenance"] if fact["layer"] == "diagram"]
         self.assertEqual({"QfiKuCMX0T3zljmCrKgm-21", "QfiKuCMX0T3zljmCrKgm-22"}, {p["id"] for p in diagram})
@@ -38,7 +38,7 @@ class EngineTests(unittest.TestCase):
         self.assertFalse(result["abstained"])
         self.assertEqual("backward chaining", result["method"])
         self.assertEqual(
-            "The diagram groups Dizi under Traditional Instruments. Its immediate category is Wind Instrument. You'll find that category within Wenchang.",
+            "Dizi falls under Traditional Instruments. Its immediate category is Wind Instrument. You'll find that category within Wenchang.",
             result["answer"],
         )
         proof, *steps = result["provenance"]
@@ -77,7 +77,7 @@ class EngineTests(unittest.TestCase):
         result = self.engine.ask("What is Dizi?")
         self.assertEqual("The Wind Instrument category includes Dizi and Suona.", self.engine.ask("Wind Instrument")["answer"])
         self.assertIn("The dizi is a flute heard in Peking opera", result["answer"])
-        self.assertIn("The diagram lists Dizi under Wind Instrument.", result["answer"])
+        self.assertIn("Dizi falls under Wind Instrument.", result["answer"])
         self.assertEqual({"diagram", "supplementary"}, {fact["layer"] for fact in result["provenance"]})
 
     def test_wuchang_definition_explains_what_it_is_and_what_it_does(self):
