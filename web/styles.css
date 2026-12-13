@@ -102,6 +102,7 @@ button { background: #29231f; padding: 7px 10px; cursor: pointer; }
 button:hover, form button { background: var(--red); border-color: #c46055; }
 button:disabled { opacity: .65; cursor: wait; }
 .suggestions button { font-size: .85rem; }
+.message .suggestions { padding: 8px 0 0; }
 
 form {
   display: flex;
