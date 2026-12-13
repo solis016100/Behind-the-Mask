@@ -1,0 +1,2022 @@
+{
+  "schema_version": "2.0",
+  "project_version": "0.2.0",
+  "metadata": {
+    "authoritative_source": "source/AI-assignment.drawio",
+    "diagram_node_count": 68,
+    "diagram_edge_count": 68,
+    "geometry_resolved_edge_count": 3,
+    "extraction_note": "Concept nodes exclude edge-label cells; relation text is attached to each parent edge."
+  },
+  "diagram": {
+    "nodes": [
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-1",
+        "label": "Chinese Opera",
+        "raw_label": "Chinese Opera",
+        "aliases": [
+          "Chinese Opera"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 351.0,
+          "y": 310.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-2",
+        "label": "Opera Type",
+        "raw_label": "Opera Type",
+        "aliases": [
+          "Opera Type"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 368.0,
+          "y": 130.65,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-6",
+        "label": "Peking Opera",
+        "raw_label": "Peking Opera",
+        "aliases": [
+          "Peking Opera",
+          "Beijing Opera",
+          "Jingju"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 583.0,
+          "y": 59.65,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-7",
+        "label": "Cantonese Opera",
+        "raw_label": "Cantonese Opera",
+        "aliases": [
+          "Cantonese Opera",
+          "Yueju Opera"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 417.0,
+          "y": -60.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-17",
+        "label": "Character Roles",
+        "raw_label": "Character Roles",
+        "aliases": [
+          "Character Roles"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 696.0,
+          "y": 224.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-20",
+        "label": "Sheng",
+        "raw_label": "Sheng",
+        "aliases": [
+          "Sheng"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 826.0,
+          "y": 14.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-23",
+        "label": "Dan",
+        "raw_label": "Dan",
+        "aliases": [
+          "Dan"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 963.0,
+          "y": 98.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-25",
+        "label": "Jing",
+        "raw_label": "Jing",
+        "aliases": [
+          "Jing"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 976.0,
+          "y": 258.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-32",
+        "label": "Chou",
+        "raw_label": "Chou",
+        "aliases": [
+          "Chou"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 952.0,
+          "y": 394.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-35",
+        "label": "Costumes",
+        "raw_label": "Costumes",
+        "aliases": [
+          "Costumes"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 908.0,
+          "y": 560.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-37",
+        "label": "Traditional Clothing",
+        "raw_label": "Traditional Clothing",
+        "aliases": [
+          "Traditional Clothing"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 1192.0,
+          "y": 592.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-39",
+        "label": "Headdresses",
+        "raw_label": "Headdresses",
+        "aliases": [
+          "Headdresses"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 1104.0,
+          "y": 730.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-41",
+        "label": "Accessories",
+        "raw_label": "Accessories",
+        "aliases": [
+          "Accessories"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 932.0,
+          "y": 800.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-42",
+        "label": "Facial Makeup",
+        "raw_label": "Facial Makeup",
+        "aliases": [
+          "Facial Makeup",
+          "face paint",
+          "makeup",
+          "mask"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 389.0,
+          "y": 734.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-50",
+        "label": "Red",
+        "raw_label": "Red",
+        "aliases": [
+          "Red"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 660.0,
+          "y": 845.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-52",
+        "label": "Black",
+        "raw_label": "Black",
+        "aliases": [
+          "Black"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 515.0,
+          "y": 954.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-56",
+        "label": "White",
+        "raw_label": "White",
+        "aliases": [
+          "White"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 325.0,
+          "y": 964.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-57",
+        "label": "Blue",
+        "raw_label": "Blue",
+        "aliases": [
+          "Blue"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 199.0,
+          "y": 884.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-61",
+        "label": "Stories & Performances",
+        "raw_label": "Stories & Performances",
+        "aliases": [
+          "Stories & Performances"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 240.0,
+          "y": 555.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-71",
+        "label": "Famous Stories",
+        "raw_label": "Famous Stories",
+        "aliases": [
+          "Famous Stories"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 210.0,
+          "y": 734.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-73",
+        "label": "Historical Events",
+        "raw_label": "Historical Events",
+        "aliases": [
+          "Historical Events"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 53.0,
+          "y": 644.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-75",
+        "label": "Mythological Stories",
+        "raw_label": "Mythological Stories",
+        "aliases": [
+          "Mythological Stories"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 26.0,
+          "y": 459.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-81",
+        "label": "Music & Performance Style",
+        "raw_label": "Music & Performance Style",
+        "aliases": [
+          "Music & Performance Style"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -167.0,
+          "y": 360.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-83",
+        "label": "Traditional Instruments",
+        "raw_label": "Traditional Instruments",
+        "aliases": [
+          "Traditional Instruments"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -363.0,
+          "y": 486.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-85",
+        "label": "Singing",
+        "raw_label": "Singing",
+        "aliases": [
+          "Singing"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -387.0,
+          "y": 320.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-87",
+        "label": "Performance Techniques",
+        "raw_label": "Performance Techniques",
+        "aliases": [
+          "Performance Techniques"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -246.00000000000003,
+          "y": 183.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-89",
+        "label": "Rhythm",
+        "raw_label": "Rhythm",
+        "aliases": [
+          "Rhythm"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 140.0,
+          "y": 234.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-91",
+        "label": "Plucked String Instrument",
+        "raw_label": "Plucked String Instrument",
+        "aliases": [
+          "Plucked String Instrument"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -710.0,
+          "y": 612.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-93",
+        "label": "Jinghu",
+        "raw_label": "Jinghu",
+        "aliases": [
+          "Jinghu"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -900.0,
+          "y": 555.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-95",
+        "label": "Erhu",
+        "raw_label": "Erhu",
+        "aliases": [
+          "Erhu"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -900.0,
+          "y": 428.71000000000004,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-97",
+        "label": "Operatic Singing",
+        "raw_label": "Operatic SInginging",
+        "aliases": [
+          "Operatic SInginging"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -550.0,
+          "y": 373.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-99",
+        "label": "Vocal Techniques",
+        "raw_label": "Vocal Techniques",
+        "aliases": [
+          "Vocal Techniques"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -507.0,
+          "y": 196.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-102",
+        "label": "Stylized Movements",
+        "raw_label": "Stylized Movements",
+        "aliases": [
+          "Stylized Movements"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -407.0,
+          "y": 124.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-104",
+        "label": "Dancing",
+        "raw_label": "Dancing",
+        "aliases": [
+          "Dancing"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -407.0,
+          "y": -21.000000000000014,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-106",
+        "label": "Martial Arts",
+        "raw_label": "Martial Arts",
+        "aliases": [
+          "Martial Arts"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -320.0,
+          "y": -131.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-108",
+        "label": "Slow Rhythm",
+        "raw_label": "Slow Rhythm",
+        "aliases": [
+          "Slow Rhythm"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -9.999999999999979,
+          "y": 160.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-110",
+        "label": "Fast Rhythm",
+        "raw_label": "Fast Rhythm",
+        "aliases": [
+          "Fast Rhythm"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 190.00000000000003,
+          "y": 96.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-112",
+        "label": "Musical Accompaniment",
+        "raw_label": "Musical Accompaniment",
+        "aliases": [
+          "Musical Accompaniment"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -167.0,
+          "y": 570.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-3",
+        "label": "Male Characters",
+        "raw_label": "Male Characters",
+        "aliases": [
+          "Male Characters",
+          "male roles"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 963.0,
+          "y": -156.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-4",
+        "label": "Female Characters",
+        "raw_label": "Female Characters",
+        "aliases": [
+          "Female Characters",
+          "female roles"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 1176.0,
+          "y": 4.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-5",
+        "label": "Painted-Face Characters",
+        "raw_label": "Painted-Face Characters",
+        "aliases": [
+          "Painted-Face Characters",
+          "Jing roles"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 1196.0,
+          "y": 258.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-6",
+        "label": "Comic Characters",
+        "raw_label": "Comic Characters",
+        "aliases": [
+          "Comic Characters",
+          "Chou roles"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 1186.0,
+          "y": 454.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-19",
+        "label": "Loyalty",
+        "raw_label": "Loyalty",
+        "aliases": [
+          "Loyalty"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 569.0,
+          "y": 650.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-20",
+        "label": "Bravery",
+        "raw_label": "Bravery",
+        "aliases": [
+          "Bravery"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 739.0,
+          "y": 656.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-25",
+        "label": "Impatience",
+        "raw_label": "Impatience",
+        "aliases": [
+          "Impatience"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 709.0,
+          "y": 1034.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-28",
+        "label": "Uprightness",
+        "raw_label": "Uprightness",
+        "aliases": [
+          "Uprightness"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 515.0,
+          "y": 1154.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-31",
+        "label": "Cunning",
+        "raw_label": "Cunning",
+        "aliases": [
+          "Cunning"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 353.0,
+          "y": 1154.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-34",
+        "label": "Treachery",
+        "raw_label": "Treachery",
+        "aliases": [
+          "Treachery"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 179.0,
+          "y": 1124.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-37",
+        "label": "Cruelty",
+        "raw_label": "Cruelty",
+        "aliases": [
+          "Cruelty"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 26.0,
+          "y": 1010.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-40",
+        "label": "Violence",
+        "raw_label": "Violence",
+        "aliases": [
+          "Violence"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -30.0,
+          "y": 828.21,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-45",
+        "label": "Bowed String Instrument",
+        "raw_label": "Bowed String Intrument",
+        "aliases": [
+          "Bowed String Intrument"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -730.0,
+          "y": 486.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-50",
+        "label": "Pipa",
+        "raw_label": "Pipa",
+        "aliases": [
+          "Pipa"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -890.0,
+          "y": 700.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-53",
+        "label": "Sichuan Opera",
+        "raw_label": "SIchuan Opera",
+        "aliases": [
+          "SIchuan Opera"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 250.0,
+          "y": -60.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-58",
+        "label": "Sichuan",
+        "raw_label": "Sichuan",
+        "aliases": [
+          "Sichuan"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 250.0,
+          "y": -257.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-61",
+        "label": "Guangdong",
+        "raw_label": "Guangdong",
+        "aliases": [
+          "Guangdong"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 500.0,
+          "y": -246.35,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-64",
+        "label": "Beijing",
+        "raw_label": "Beijing",
+        "aliases": [
+          "Beijing"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": 670.0,
+          "y": -112.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-75",
+        "label": "Face Changing",
+        "raw_label": "Face Changing",
+        "aliases": [
+          "Face Changing"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -216.0,
+          "y": -257.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-80",
+        "label": "Acrobatics",
+        "raw_label": "Acrobatics",
+        "aliases": [
+          "Acrobatics"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -90.0,
+          "y": -144.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-81",
+        "label": "Sleeve Dancing",
+        "raw_label": "Sleeve Dancing",
+        "aliases": [
+          "Sleeve Dancing"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -23.0,
+          "y": -2.0,
+          "width": 126.0,
+          "height": 126.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-1",
+        "label": "Wenchang",
+        "raw_label": "Wenchang",
+        "aliases": [
+          "Wenchang"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -567.0,
+          "y": 528.71,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-4",
+        "label": "Wuchang",
+        "raw_label": "Wuchang",
+        "aliases": [
+          "Wuchang"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -350.0,
+          "y": 681.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-8",
+        "label": "Bangu",
+        "raw_label": "Bangu",
+        "aliases": [
+          "Bangu"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -466.64,
+          "y": 1052.03,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-10",
+        "label": "Daluo",
+        "raw_label": "Daluo",
+        "aliases": [
+          "Daluo"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -346.64,
+          "y": 1082.38,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-11",
+        "label": "Xiaoluo",
+        "raw_label": "Xiaoluo",
+        "aliases": [
+          "Xiaoluo"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -226.64,
+          "y": 1063.82,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-26",
+        "label": "Wind Instrument",
+        "raw_label": "Wind Instrument",
+        "aliases": [
+          "Wind Instrument"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -590.0,
+          "y": 700.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-29",
+        "label": "Dizi",
+        "raw_label": "Dizi",
+        "aliases": [
+          "Dizi"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -760.0,
+          "y": 771.0,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-33",
+        "label": "Suona",
+        "raw_label": "Suona",
+        "aliases": [
+          "Suona"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -660.0,
+          "y": 864.21,
+          "width": 100.0,
+          "height": 100.0
+        }
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-38",
+        "label": "Percussion",
+        "raw_label": "Percussion",
+        "aliases": [
+          "Percussion"
+        ],
+        "fact_layer": "diagram",
+        "geometry": {
+          "x": -349.64,
+          "y": 872.03,
+          "width": 100.0,
+          "height": 100.0
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-5",
+        "source": "LHNebhHgYgbJOOYXOV1g-2",
+        "target": "LHNebhHgYgbJOOYXOV1g-6",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-15",
+        "source": "LHNebhHgYgbJOOYXOV1g-1",
+        "target": "LHNebhHgYgbJOOYXOV1g-17",
+        "predicate": "Has",
+        "raw_predicate": "Has",
+        "predicate_key": "has",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-19",
+        "source": "LHNebhHgYgbJOOYXOV1g-17",
+        "target": "LHNebhHgYgbJOOYXOV1g-20",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-9",
+        "source": "LHNebhHgYgbJOOYXOV1g-25",
+        "target": "QfiKuCMX0T3zljmCrKgm-5",
+        "predicate": "Represents",
+        "raw_predicate": "Represents",
+        "predicate_key": "represents",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-26",
+        "source": "LHNebhHgYgbJOOYXOV1g-17",
+        "target": "LHNebhHgYgbJOOYXOV1g-23",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-27",
+        "source": "LHNebhHgYgbJOOYXOV1g-17",
+        "target": "LHNebhHgYgbJOOYXOV1g-25",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-31",
+        "source": "LHNebhHgYgbJOOYXOV1g-17",
+        "target": "LHNebhHgYgbJOOYXOV1g-32",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-33",
+        "source": "LHNebhHgYgbJOOYXOV1g-1",
+        "target": "LHNebhHgYgbJOOYXOV1g-35",
+        "predicate": "uses",
+        "raw_predicate": "uses",
+        "predicate_key": "uses",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-36",
+        "source": "LHNebhHgYgbJOOYXOV1g-35",
+        "target": "LHNebhHgYgbJOOYXOV1g-37",
+        "predicate": "Has",
+        "raw_predicate": "Has",
+        "predicate_key": "has",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-38",
+        "source": "LHNebhHgYgbJOOYXOV1g-35",
+        "target": "LHNebhHgYgbJOOYXOV1g-39",
+        "predicate": "Has",
+        "raw_predicate": "Has",
+        "predicate_key": "has",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-40",
+        "source": "LHNebhHgYgbJOOYXOV1g-35",
+        "target": "LHNebhHgYgbJOOYXOV1g-41",
+        "predicate": "Has",
+        "raw_predicate": "Has",
+        "predicate_key": "has",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-49",
+        "source": "LHNebhHgYgbJOOYXOV1g-42",
+        "target": "LHNebhHgYgbJOOYXOV1g-50",
+        "predicate": "uses colour",
+        "raw_predicate": "uses colour",
+        "predicate_key": "uses_colour",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-51",
+        "source": "LHNebhHgYgbJOOYXOV1g-42",
+        "target": "LHNebhHgYgbJOOYXOV1g-52",
+        "predicate": "uses colour",
+        "raw_predicate": "uses colour",
+        "predicate_key": "uses_colour",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-53",
+        "source": "LHNebhHgYgbJOOYXOV1g-1",
+        "target": "LHNebhHgYgbJOOYXOV1g-42",
+        "predicate": "Uses",
+        "raw_predicate": "Uses",
+        "predicate_key": "uses",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-55",
+        "source": "LHNebhHgYgbJOOYXOV1g-42",
+        "target": "LHNebhHgYgbJOOYXOV1g-56",
+        "predicate": "uses colour",
+        "raw_predicate": "uses colour",
+        "predicate_key": "uses_colour",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-58",
+        "source": "LHNebhHgYgbJOOYXOV1g-42",
+        "target": "LHNebhHgYgbJOOYXOV1g-57",
+        "predicate": "uses colour",
+        "raw_predicate": "uses colour",
+        "predicate_key": "uses_colour",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-60",
+        "source": "LHNebhHgYgbJOOYXOV1g-1",
+        "target": "LHNebhHgYgbJOOYXOV1g-61",
+        "predicate": "Presents",
+        "raw_predicate": "Presents",
+        "predicate_key": "presents",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-69",
+        "source": "LHNebhHgYgbJOOYXOV1g-61",
+        "target": "LHNebhHgYgbJOOYXOV1g-71",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-72",
+        "source": "LHNebhHgYgbJOOYXOV1g-61",
+        "target": "LHNebhHgYgbJOOYXOV1g-73",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-74",
+        "source": "LHNebhHgYgbJOOYXOV1g-61",
+        "target": "LHNebhHgYgbJOOYXOV1g-75",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-80",
+        "source": "LHNebhHgYgbJOOYXOV1g-1",
+        "target": "LHNebhHgYgbJOOYXOV1g-81",
+        "predicate": "Incorporates",
+        "raw_predicate": "Incorporates",
+        "predicate_key": "incorporates",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-82",
+        "source": "LHNebhHgYgbJOOYXOV1g-81",
+        "target": "LHNebhHgYgbJOOYXOV1g-83",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-84",
+        "source": "LHNebhHgYgbJOOYXOV1g-81",
+        "target": "LHNebhHgYgbJOOYXOV1g-85",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-86",
+        "source": "LHNebhHgYgbJOOYXOV1g-81",
+        "target": "LHNebhHgYgbJOOYXOV1g-87",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-88",
+        "source": "LHNebhHgYgbJOOYXOV1g-81",
+        "target": "LHNebhHgYgbJOOYXOV1g-89",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-90",
+        "source": "LD3zrbEqo6weG73lvxvi-1",
+        "target": "LHNebhHgYgbJOOYXOV1g-91",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-94",
+        "source": "LD3zrbEqo6weG73lvxvi-1",
+        "target": "QfiKuCMX0T3zljmCrKgm-45",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-96",
+        "source": "LHNebhHgYgbJOOYXOV1g-85",
+        "target": "LHNebhHgYgbJOOYXOV1g-97",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-98",
+        "source": "LHNebhHgYgbJOOYXOV1g-85",
+        "target": "LHNebhHgYgbJOOYXOV1g-99",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-101",
+        "source": "LHNebhHgYgbJOOYXOV1g-87",
+        "target": "LHNebhHgYgbJOOYXOV1g-102",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-103",
+        "source": "LHNebhHgYgbJOOYXOV1g-87",
+        "target": "LHNebhHgYgbJOOYXOV1g-104",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-105",
+        "source": "LHNebhHgYgbJOOYXOV1g-87",
+        "target": "LHNebhHgYgbJOOYXOV1g-106",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-107",
+        "source": "LHNebhHgYgbJOOYXOV1g-89",
+        "target": "LHNebhHgYgbJOOYXOV1g-108",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-109",
+        "source": "LHNebhHgYgbJOOYXOV1g-89",
+        "target": "LHNebhHgYgbJOOYXOV1g-110",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LHNebhHgYgbJOOYXOV1g-111",
+        "source": "LHNebhHgYgbJOOYXOV1g-81",
+        "target": "LHNebhHgYgbJOOYXOV1g-112",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-15",
+        "source": "LHNebhHgYgbJOOYXOV1g-20",
+        "target": "QfiKuCMX0T3zljmCrKgm-3",
+        "predicate": "Represents",
+        "raw_predicate": "Represents",
+        "predicate_key": "represents",
+        "fact_layer": "diagram",
+        "endpoint_origin": "geometry_resolved",
+        "uncertainty": {
+          "status": "geometry_resolved",
+          "confidence": 0.99,
+          "evidence": "targetPoint (986,-46) lies inside Male Characters bounds x=963..1089, y=-156..-30",
+          "source_point": [
+            936.0,
+            4.0
+          ],
+          "target_point": [
+            986.0,
+            -46.0
+          ]
+        },
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-17",
+        "source": "LHNebhHgYgbJOOYXOV1g-23",
+        "target": "QfiKuCMX0T3zljmCrKgm-4",
+        "predicate": "Represents",
+        "raw_predicate": "Represents",
+        "predicate_key": "represents",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-21",
+        "source": "LHNebhHgYgbJOOYXOV1g-50",
+        "target": "QfiKuCMX0T3zljmCrKgm-19",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "geometry_resolved",
+        "uncertainty": {
+          "status": "geometry_resolved",
+          "confidence": 0.99,
+          "evidence": "sourcePoint (705.116,847.234) lies inside Red bounds x=660..786, y=845..971",
+          "source_point": [
+            705.116,
+            847.2339999999999
+          ],
+          "target_point": [
+            729.0,
+            834.21
+          ]
+        },
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-22",
+        "source": "LHNebhHgYgbJOOYXOV1g-50",
+        "target": "QfiKuCMX0T3zljmCrKgm-20",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "geometry_resolved",
+        "uncertainty": {
+          "status": "geometry_resolved",
+          "confidence": 0.99,
+          "evidence": "sourcePoint (753.5,851.392) lies inside Red bounds x=660..786, y=845..971",
+          "source_point": [
+            753.5,
+            851.3919999999998
+          ],
+          "target_point": [
+            729.0,
+            834.21
+          ]
+        },
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-26",
+        "source": "LHNebhHgYgbJOOYXOV1g-52",
+        "target": "QfiKuCMX0T3zljmCrKgm-25",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-29",
+        "source": "LHNebhHgYgbJOOYXOV1g-52",
+        "target": "QfiKuCMX0T3zljmCrKgm-28",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-32",
+        "source": "LHNebhHgYgbJOOYXOV1g-56",
+        "target": "QfiKuCMX0T3zljmCrKgm-31",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-35",
+        "source": "LHNebhHgYgbJOOYXOV1g-56",
+        "target": "QfiKuCMX0T3zljmCrKgm-34",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-38",
+        "source": "LHNebhHgYgbJOOYXOV1g-57",
+        "target": "QfiKuCMX0T3zljmCrKgm-37",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-41",
+        "source": "LHNebhHgYgbJOOYXOV1g-57",
+        "target": "QfiKuCMX0T3zljmCrKgm-40",
+        "predicate": "Symbolizes",
+        "raw_predicate": "Symbolizes",
+        "predicate_key": "symbolizes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-43",
+        "source": "LHNebhHgYgbJOOYXOV1g-32",
+        "target": "QfiKuCMX0T3zljmCrKgm-6",
+        "predicate": "Represents",
+        "raw_predicate": "Represents",
+        "predicate_key": "represents",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-46",
+        "source": "QfiKuCMX0T3zljmCrKgm-45",
+        "target": "LHNebhHgYgbJOOYXOV1g-93",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-48",
+        "source": "QfiKuCMX0T3zljmCrKgm-45",
+        "target": "LHNebhHgYgbJOOYXOV1g-95",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-51",
+        "source": "LHNebhHgYgbJOOYXOV1g-91",
+        "target": "QfiKuCMX0T3zljmCrKgm-50",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-54",
+        "source": "LHNebhHgYgbJOOYXOV1g-2",
+        "target": "LHNebhHgYgbJOOYXOV1g-7",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-56",
+        "source": "LHNebhHgYgbJOOYXOV1g-2",
+        "target": "QfiKuCMX0T3zljmCrKgm-53",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-59",
+        "source": "QfiKuCMX0T3zljmCrKgm-53",
+        "target": "QfiKuCMX0T3zljmCrKgm-58",
+        "predicate": "Developed in",
+        "raw_predicate": "Developed in",
+        "predicate_key": "developed_in",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-62",
+        "source": "LHNebhHgYgbJOOYXOV1g-7",
+        "target": "QfiKuCMX0T3zljmCrKgm-61",
+        "predicate": "Developed in",
+        "raw_predicate": "Developed in",
+        "predicate_key": "developed_in",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-65",
+        "source": "LHNebhHgYgbJOOYXOV1g-6",
+        "target": "QfiKuCMX0T3zljmCrKgm-64",
+        "predicate": "Developed in",
+        "raw_predicate": "Developed in",
+        "predicate_key": "developed_in",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-67",
+        "source": "LHNebhHgYgbJOOYXOV1g-1",
+        "target": "LHNebhHgYgbJOOYXOV1g-2",
+        "predicate": "Has",
+        "raw_predicate": "Has",
+        "predicate_key": "has",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-76",
+        "source": "LHNebhHgYgbJOOYXOV1g-87",
+        "target": "QfiKuCMX0T3zljmCrKgm-75",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-78",
+        "source": "QfiKuCMX0T3zljmCrKgm-53",
+        "target": "QfiKuCMX0T3zljmCrKgm-75",
+        "predicate": "Is famous for",
+        "raw_predicate": "Is famous for",
+        "predicate_key": "is_famous_for",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-82",
+        "source": "LHNebhHgYgbJOOYXOV1g-87",
+        "target": "QfiKuCMX0T3zljmCrKgm-80",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "QfiKuCMX0T3zljmCrKgm-84",
+        "source": "LHNebhHgYgbJOOYXOV1g-87",
+        "target": "QfiKuCMX0T3zljmCrKgm-81",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-2",
+        "source": "LHNebhHgYgbJOOYXOV1g-83",
+        "target": "LD3zrbEqo6weG73lvxvi-1",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-5",
+        "source": "LHNebhHgYgbJOOYXOV1g-83",
+        "target": "LD3zrbEqo6weG73lvxvi-4",
+        "predicate": "Include",
+        "raw_predicate": "Include",
+        "predicate_key": "include",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-12",
+        "source": "LD3zrbEqo6weG73lvxvi-38",
+        "target": "LD3zrbEqo6weG73lvxvi-8",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-14",
+        "source": "LD3zrbEqo6weG73lvxvi-38",
+        "target": "LD3zrbEqo6weG73lvxvi-10",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-16",
+        "source": "LD3zrbEqo6weG73lvxvi-38",
+        "target": "LD3zrbEqo6weG73lvxvi-11",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-27",
+        "source": "LD3zrbEqo6weG73lvxvi-1",
+        "target": "LD3zrbEqo6weG73lvxvi-26",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-31",
+        "source": "LD3zrbEqo6weG73lvxvi-26",
+        "target": "LD3zrbEqo6weG73lvxvi-29",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-34",
+        "source": "LD3zrbEqo6weG73lvxvi-26",
+        "target": "LD3zrbEqo6weG73lvxvi-33",
+        "predicate": "Includes",
+        "raw_predicate": "Includes",
+        "predicate_key": "includes",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      },
+      {
+        "id": "LD3zrbEqo6weG73lvxvi-40",
+        "source": "LD3zrbEqo6weG73lvxvi-4",
+        "target": "LD3zrbEqo6weG73lvxvi-38",
+        "predicate": "Uses",
+        "raw_predicate": "Uses",
+        "predicate_key": "uses",
+        "fact_layer": "diagram",
+        "endpoint_origin": "explicit_xml",
+        "uncertainty": null,
+        "source_ref": "source/AI-assignment.drawio"
+      }
+    ]
+  },
+  "supplementary": {
+    "separation_note": "These facts are not claims extracted from the assignment diagram. They are independently sourced and never overwrite diagram facts.",
+    "sources": [
+      {
+        "id": "visit-beijing-peking-opera",
+        "title": "Peking Opera",
+        "publisher": "Visit Beijing",
+        "url": "https://english.visitbeijing.com.cn/article/47ONmHzWDVU",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "unesco-peking-decision",
+        "title": "Peking opera inscription decision (5.COM 6.7)",
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "url": "https://ich.unesco.org/en/decisions/5.COM/6.7",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "unesco-peking",
+        "title": "Peking opera",
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "url": "https://ich.unesco.org/en/RL/peking-opera-00418",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "unesco-yueju",
+        "title": "Yueju opera",
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "url": "https://ich.unesco.org/en/RL/cantonese-opera-00203",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "unesco-kunqu",
+        "title": "Kun Qu opera",
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "url": "https://ich.unesco.org/en/RL/kun-qu-opera-00004",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "facts": [
+      {
+        "id": "supp-001",
+        "subject": "Peking Opera",
+        "predicate": "incorporates",
+        "object": "singing, reciting, acting, and martial arts",
+        "fact_layer": "supplementary",
+        "source_ref": "unesco-peking"
+      },
+      {
+        "id": "supp-002",
+        "subject": "Peking Opera",
+        "predicate": "was inscribed in",
+        "object": "2010 on UNESCO's Representative List",
+        "fact_layer": "supplementary",
+        "source_ref": "unesco-peking"
+      },
+      {
+        "id": "supp-003",
+        "subject": "Cantonese Opera",
+        "predicate": "is rooted in",
+        "object": "the Cantonese-speaking provinces of Guangdong and Guangxi",
+        "fact_layer": "supplementary",
+        "source_ref": "unesco-yueju"
+      },
+      {
+        "id": "supp-004",
+        "subject": "Cantonese Opera",
+        "predicate": "combines",
+        "object": "string and percussion instruments, elaborate costumes, and face painting",
+        "fact_layer": "supplementary",
+        "source_ref": "unesco-yueju"
+      },
+      {
+        "id": "supp-005",
+        "subject": "Kun Qu Opera",
+        "predicate": "developed in",
+        "object": "Kunshan during the Ming dynasty",
+        "fact_layer": "supplementary",
+        "source_ref": "unesco-kunqu"
+      },
+      {
+        "id": "supp-006",
+        "subject": "Facial makeup in Peking opera",
+        "predicate": "uses",
+        "object": "colors and patterns to show a character's personality and social identity",
+        "fact_layer": "supplementary",
+        "source_ref": "unesco-peking-decision"
+      },
+      {
+        "id": "supp-007",
+        "subject": "The dizi",
+        "predicate": "is",
+        "object": "a flute heard in Peking opera, particularly in civilian plays",
+        "fact_layer": "supplementary",
+        "source_ref": "unesco-peking-decision"
+      },
+      {
+        "id": "supp-008",
+        "subject": "Wuchang",
+        "predicate": "is",
+        "object": "the percussion section of a Peking opera orchestra",
+        "fact_layer": "supplementary",
+        "source_ref": "visit-beijing-peking-opera",
+        "definition": true
+      },
+      {
+        "id": "supp-009",
+        "subject": "Wuchang",
+        "predicate": "provides",
+        "object": "rhythmic accompaniment for stage action such as acrobatic fight scenes",
+        "fact_layer": "supplementary",
+        "source_ref": "visit-beijing-peking-opera",
+        "definition": true
+      }
+    ]
+  },
+  "rules": [
+    {
+      "id": "R1",
+      "name": "containment transitivity",
+      "description": "IF A contains B and B contains C, infer A contains C; support retains both source edges."
+    }
+  ]
+}

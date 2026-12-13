@@ -1,0 +1,13 @@
+[Unit]
+Description=Behind the Mask chatbot
+StartLimitIntervalSec=0
+
+[Service]
+WorkingDirectory=%h/.local/share/behind-the-mask/current
+ExecStart=/usr/bin/python3 -m btm.server --host 192.168.0.16 --port 8765
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+[Install]
+WantedBy=default.target

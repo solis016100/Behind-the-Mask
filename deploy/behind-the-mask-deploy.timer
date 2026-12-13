@@ -1,0 +1,10 @@
+[Unit]
+Description=Check GitHub for Behind the Mask updates
+
+[Timer]
+OnActiveSec=1min
+OnUnitInactiveSec=1min
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

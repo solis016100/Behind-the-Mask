@@ -1,0 +1,6 @@
+[Unit]
+Description=Deploy Behind the Mask from GitHub
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/bash %h/eden-src/Behind-the-Mask/deploy/deploy.sh

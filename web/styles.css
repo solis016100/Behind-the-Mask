@@ -1,0 +1,118 @@
+:root {
+  color-scheme: dark;
+  --bg: #11100f;
+  --line: #44382f;
+  --ink: #eee1cd;
+  --red: #a3443d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 80% 0, #321b19, transparent 34%), var(--bg);
+  color: var(--ink);
+  font: 15px/1.55 system-ui, sans-serif;
+}
+
+header, main {
+  width: min(860px, 92vw);
+  margin: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 0 18px;
+}
+
+h1 {
+  margin: 0;
+  color: #f5dfbf;
+  font: clamp(1.9rem, 5vw, 3rem) Georgia, serif;
+}
+
+.mask {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 50px;
+  flex: none;
+  border: 2px solid #d5a873;
+  border-radius: 50% 50% 42% 42%;
+  color: #da655a;
+  font: 24px Georgia, serif;
+  box-shadow: inset -10px 0 #692a2a;
+}
+
+main {
+  margin-bottom: 24px;
+  background: #1b1816;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+#messages {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: clamp(220px, 60vh, 600px);
+  overflow: auto;
+  padding: 18px;
+}
+
+.message {
+  align-self: flex-start;
+  max-width: 88%;
+  background: #28231f;
+  border-radius: 4px 14px 14px;
+  padding: 12px 15px;
+  overflow-wrap: anywhere;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #71322f;
+  border-radius: 14px 4px 14px 14px;
+}
+
+.message p { margin: 0; }
+.message details { margin-top: 8px; color: #d7b78e; }
+.message summary { cursor: pointer; font-size: .85rem; }
+.message pre { white-space: pre-wrap; font: 11px/1.55 ui-monospace, monospace; color: #b8c9ae; }
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0 14px 12px;
+}
+
+button, input {
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font: inherit;
+}
+
+button { background: #29231f; padding: 7px 10px; cursor: pointer; }
+button:hover, form button { background: var(--red); border-color: #c46055; }
+button:disabled { opacity: .65; cursor: wait; }
+.suggestions button { font-size: .85rem; }
+
+form {
+  display: flex;
+  gap: 9px;
+  padding: 14px;
+  border-top: 1px solid var(--line);
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  background: #141211;
+  padding: 10px 12px;
+}

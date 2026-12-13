@@ -1,0 +1,10 @@
+[project]
+name = "behind-the-mask-ai"
+version = "0.2.0"
+description = "Offline explainable symbolic AI for a Chinese opera assignment"
+requires-python = ">=3.10"
+
+[project.scripts]
+btm = "btm.cli:main"
+btm-server = "btm.server:main"
+
