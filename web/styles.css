@@ -34,17 +34,18 @@ h1 {
   font: clamp(1.9rem, 5vw, 3rem) Georgia, serif;
 }
 
-.mask {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 50px;
+.emblem {
+  display: block;
   flex: none;
-  border: 2px solid #d5a873;
-  border-radius: 50% 50% 42% 42%;
-  color: #da655a;
-  font: 24px Georgia, serif;
-  box-shadow: inset -10px 0 #692a2a;
+  border-radius: 50%;
+  background: #f6f0e8;
+  object-fit: cover;
+}
+
+.message.welcoming {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 main {
