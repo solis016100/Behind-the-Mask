@@ -43,6 +43,19 @@ const quizQuestions = [
 let quiz = null;
 let quizActions = null;
 let tutorActions = null;
+const makeupMeanings = {
+  Red: 'loyalty and bravery',
+  Black: 'impatience and uprightness',
+  White: 'cunning and treachery',
+  Blue: 'cruelty and violence',
+};
+const characterScenarios = [
+  ['Red', 'A young general stands by a friend even when it puts them in danger.', 'Look for the color that signals both devotion and courage.'],
+  ['Black', 'A court official insists on doing what is right, but quickly loses patience.', 'Look for the color that suggests both doing what is right and having a short temper.'],
+  ['White', 'An adviser earns the ruler’s trust while secretly plotting to betray them.', 'Look for the color that suggests cleverness used to deceive someone.'],
+];
+let challenge = null;
+let challengeActions = null;
 let studentName = readName();
 
 function localGreeting() {
@@ -104,8 +117,10 @@ function showQuizActions(article, actions) {
 
 function offerLessons(article) {
   tutorActions?.remove();
-  tutorActions = appendActions(article, lessons.map(([label, question]) =>
-    [label, () => teach(question)]));
+  tutorActions = appendActions(article, [
+    ...lessons.map(([label, question]) => [label, () => teach(question)]),
+    ['Design a character', startChallenge],
+  ]);
 }
 
 function inviteLesson(greeting) {
@@ -176,6 +191,7 @@ async function teach(question) {
 }
 
 function startQuiz() {
+  endChallenge();
   if (quiz) {
     quizActions?.querySelector('button').focus();
     return;
@@ -207,8 +223,112 @@ function checkQuizAnswer(index) {
   }
 }
 
+function showChallengeActions(article, actions) {
+  challengeActions?.remove();
+  challengeActions = appendActions(article, actions);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function endChallenge() {
+  challenge = null;
+  challengeActions?.remove();
+  challengeActions = null;
+}
+
+function startChallenge() {
+  if (challenge) {
+    challengeActions?.querySelector('button').focus();
+    return;
+  }
+  quiz = null;
+  quizActions?.remove();
+  quizActions = null;
+  challenge = {index: 0, reflecting: false};
+  showCharacterScenario();
+}
+
+function offerCharacterColors(article) {
+  showChallengeActions(article, [
+    ...Object.keys(makeupMeanings).map(color => [color, () => ask(color)]),
+    ['Hint', () => ask('hint')],
+    ['Show answer', () => ask('show answer')],
+  ]);
+}
+
+function showCharacterScenario() {
+  const [, prompt] = characterScenarios[challenge.index];
+  const article = appendMessage(
+    `Round ${challenge.index + 1} of ${characterScenarios.length}. ${prompt} What makeup color would you choose?`,
+    'ai',
+  );
+  offerCharacterColors(article);
+}
+
+function checkCharacterColor(guess) {
+  const [color] = characterScenarios[challenge.index];
+  if (guess && guess !== color) {
+    const article = appendMessage(`${guess} suggests ${makeupMeanings[guess]}. Think about the character’s motives and try another color, or ask for a hint.`, 'ai');
+    offerCharacterColors(article);
+    return;
+  }
+  challenge.reflecting = true;
+  const result = guess ? 'That fits!' : `I’d choose ${color.toLowerCase()}.`;
+  const article = appendMessage(
+    `${result} ${color} makeup suggests ${makeupMeanings[color]}. How do those traits fit this character? Tell me in one sentence, or skip to the next round.`,
+    'ai',
+  );
+  showChallengeActions(article, [['Skip explanation', () => advanceChallenge(false)]]);
+}
+
+function advanceChallenge(reflected) {
+  if (reflected) {
+    const [color] = characterScenarios[challenge.index];
+    appendMessage(`A strong explanation connects the character’s actions to ${makeupMeanings[color]}, the traits their makeup suggests.`, 'ai');
+  }
+  challenge.index++;
+  challenge.reflecting = false;
+  if (challenge.index < characterScenarios.length) {
+    showCharacterScenario();
+    return;
+  }
+  endChallenge();
+  const article = appendMessage('You finished all three character designs. Want to practice again or try the Chinese opera quiz?', 'ai');
+  showChallengeActions(article, [['Play again', startChallenge], ['Try the quiz', startQuiz]]);
+}
+
+function handleChallenge(command, question) {
+  if (!challenge) return false;
+  if (challenge.reflecting) {
+    if (question.endsWith('?')) return false;
+    advanceChallenge(command !== 'skip explanation');
+    return true;
+  }
+  if (command === 'hint') {
+    offerCharacterColors(appendMessage(characterScenarios[challenge.index][2], 'ai'));
+    return true;
+  }
+  if (command === 'show answer') {
+    checkCharacterColor();
+    return true;
+  }
+  const guess = /^(?:(?:i (?:choose|pick|would pick)|the answer is) )?(red|black|white|blue)(?: (?:makeup|facial makeup))?$/.exec(command);
+  if (!guess) return false;
+  checkCharacterColor(guess[1][0].toUpperCase() + guess[1].slice(1));
+  return true;
+}
+
 async function ask(question) {
   appendMessage(question, 'user');
+  const command = question.toLowerCase().replace(/[.?!]+$/, '').trim();
+  if (['design a character', 'character challenge', 'start challenge'].includes(command)) {
+    startChallenge();
+    return;
+  }
+  if (command === 'stop challenge') {
+    endChallenge();
+    inviteLesson('You can start another character design whenever you like.');
+    return;
+  }
   const nameIntroduction = /^(?:my name is|call me)\s+(.{1,50}?)\s*[!.]*$/i.exec(question);
   if (nameIntroduction) {
     rememberName(nameIntroduction[1].trim());
@@ -242,6 +362,7 @@ async function ask(question) {
     messages.scrollTop = messages.scrollHeight;
     return;
   }
+  if (handleChallenge(command, question)) return;
   messages.scrollTop = messages.scrollHeight;
   buttons.forEach(button => { button.disabled = true; });
   try {
