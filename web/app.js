@@ -120,6 +120,7 @@ function offerLessons(article) {
   tutorActions = appendActions(article, [
     ...lessons.map(([label, question]) => [label, () => teach(question)]),
     ['Design a character', startChallenge],
+    ['The Mask Switch', startMaskSwitch],
   ]);
 }
 
@@ -191,6 +192,7 @@ async function teach(question) {
 }
 
 function startQuiz() {
+  maskSwitch.close();
   endChallenge();
   if (quiz) {
     quizActions?.querySelector('button').focus();
@@ -236,6 +238,7 @@ function endChallenge() {
 }
 
 function startChallenge() {
+  maskSwitch.close();
   if (challenge) {
     challengeActions?.querySelector('button').focus();
     return;
@@ -311,15 +314,34 @@ function handleChallenge(command, question) {
     checkCharacterColor();
     return true;
   }
-  const guess = /^(?:(?:i (?:choose|pick|would pick)|the answer is) )?(red|black|white|blue)(?: (?:makeup|facial makeup))?$/.exec(command);
+  const guess = readColorChoice(command);
   if (!guess) return false;
-  checkCharacterColor(guess[1][0].toUpperCase() + guess[1].slice(1));
+  checkCharacterColor(guess);
   return true;
+}
+
+function readColorChoice(command) {
+  const match = /^(?:(?:i (?:choose|pick|would pick)|the answer is) )?(red|black|white|blue)(?: (?:makeup|facial makeup))?$/.exec(command);
+  return match ? match[1][0].toUpperCase() + match[1].slice(1) : null;
+}
+
+const maskSwitch = createMaskSwitch({appendMessage, appendActions, makeupMeanings, readColorChoice, ask, messages});
+
+function startMaskSwitch() {
+  endChallenge();
+  quiz = null;
+  quizActions?.remove();
+  quizActions = null;
+  maskSwitch.open(studentName);
 }
 
 async function ask(question) {
   appendMessage(question, 'user');
   const command = question.toLowerCase().replace(/[.?!]+$/, '').trim();
+  if (['the mask switch', 'mask switch', 'start mask switch'].includes(command)) {
+    startMaskSwitch();
+    return;
+  }
   if (['design a character', 'character challenge', 'start challenge'].includes(command)) {
     startChallenge();
     return;
@@ -362,6 +384,7 @@ async function ask(question) {
     messages.scrollTop = messages.scrollHeight;
     return;
   }
+  if (maskSwitch.handle(command, question)) return;
   if (handleChallenge(command, question)) return;
   messages.scrollTop = messages.scrollHeight;
   buttons.forEach(button => { button.disabled = true; });

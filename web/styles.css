@@ -148,3 +148,44 @@ input {
 .listen { margin-top: 8px; font-size: .85rem; }
 .voice-status { margin: 0; padding: 0 14px 12px; font-size: .85rem; }
 .voice-status:empty { display: none; }
+
+.mask-stage {
+  margin: 12px 0 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.mask-stage figcaption {
+  text-align: center;
+  font: italic 1.05rem Georgia, serif;
+}
+
+.mask-stage-views {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: .85rem;
+}
+
+.stage-mask {
+  width: 49px;
+  height: 60px;
+  margin: 0 auto 4px;
+  border: 2px solid #39312c;
+  border-radius: 46% 46% 47% 47% / 38% 38% 60% 60%;
+  background:
+    radial-gradient(ellipse 6px 3px at 31% 40%, #33251f 95%, transparent),
+    radial-gradient(ellipse 6px 3px at 69% 40%, #33251f 95%, transparent),
+    radial-gradient(ellipse 6px 2px at 50% 74%, #33251f 95%, transparent),
+    var(--mask-fill);
+}
+
+.stage-mask[data-color="red"] { --mask-fill: #d5665b; }
+.stage-mask[data-color="black"] { --mask-fill: #796e69; }
+.stage-mask[data-color="white"] { --mask-fill: #f4f0e9; }
+.stage-mask[data-color="blue"] { --mask-fill: #7999bc; }
