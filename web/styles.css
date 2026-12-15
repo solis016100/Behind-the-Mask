@@ -57,9 +57,13 @@ h1 {
 
 .message.welcoming {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
 }
+
+.welcoming > p { flex: 1; }
+.welcoming > .suggestions, .name-form { flex-basis: 100%; }
 
 main {
   margin-bottom: 24px;
@@ -132,3 +136,11 @@ input {
   background: #fff;
   padding: 10px 12px;
 }
+
+.message .name-form {
+  padding: 4px 0 0;
+  border: 0;
+  flex-wrap: wrap;
+}
+
+.name-form input { min-width: min(100%, 120px); }

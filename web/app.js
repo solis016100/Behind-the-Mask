@@ -2,6 +2,12 @@ const messages = document.querySelector('#messages');
 const form = document.querySelector('#ask');
 const input = document.querySelector('#question');
 const buttons = document.querySelectorAll('button');
+const NAME_KEY = 'behind-the-mask.student-name';
+const lessons = [
+  ['Face makeup', 'What does red makeup mean?'],
+  ['Instruments', 'What is Wuchang?'],
+  ['Character roles', 'What are Character Roles?'],
+];
 const quizQuestions = [
   {
     prompt: 'What does red facial makeup symbolize?',
@@ -36,14 +42,32 @@ const quizQuestions = [
 ];
 let quiz = null;
 let quizActions = null;
+let tutorActions = null;
+let studentName = readName();
 
 function localGreeting() {
   const hour = new Date().getHours();
   const greeting = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
-  return `${greeting}! What would you like to know about Chinese opera?`;
+  return studentName ? `${greeting}, ${studentName}!` : `${greeting}!`;
 }
 
-document.querySelector('#welcome').textContent = localGreeting();
+function readName() {
+  try {
+    return localStorage.getItem(NAME_KEY) || '';
+  } catch {
+    return '';
+  }
+}
+
+function rememberName(name) {
+  studentName = name;
+  try {
+    if (name) localStorage.setItem(NAME_KEY, name);
+    else localStorage.removeItem(NAME_KEY);
+  } catch {
+    // Storage is optional. The name still works until this page is closed.
+  }
+}
 
 function appendMessage(text, speaker) {
   const article = document.createElement('article');
@@ -56,20 +80,97 @@ function appendMessage(text, speaker) {
   return article;
 }
 
-function showQuizActions(article, actions) {
-  quizActions?.remove();
-  quizActions = document.createElement('div');
-  quizActions.className = 'suggestions';
+function appendActions(article, actions) {
+  const row = document.createElement('div');
+  row.className = 'suggestions';
   for (const [label, run] of actions) {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = label;
     button.addEventListener('click', run);
-    quizActions.append(button);
+    row.append(button);
   }
-  article.append(quizActions);
+  article.append(row);
+  return row;
+}
+
+function showQuizActions(article, actions) {
+  quizActions?.remove();
+  quizActions = appendActions(article, actions);
   quizActions.querySelector('button').focus();
   messages.scrollTop = messages.scrollHeight;
+}
+
+function offerLessons(article) {
+  tutorActions?.remove();
+  tutorActions = appendActions(article, lessons.map(([label, question]) =>
+    [label, () => teach(question)]));
+}
+
+function inviteLesson(greeting) {
+  const article = appendMessage(`${greeting} Let's start with a short Chinese opera lesson. Pick a topic below.`, 'ai');
+  offerLessons(article);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function askForName(article) {
+  const nameForm = document.createElement('form');
+  nameForm.className = 'name-form';
+  const nameInput = document.createElement('input');
+  nameInput.placeholder = 'Your name';
+  nameInput.setAttribute('aria-label', 'Your name');
+  nameInput.autocomplete = 'given-name';
+  nameInput.maxLength = 50;
+  nameInput.required = true;
+
+  const save = document.createElement('button');
+  save.type = 'submit';
+  save.textContent = 'Continue';
+  const skip = document.createElement('button');
+  skip.type = 'button';
+  skip.textContent = 'Skip';
+  nameForm.append(nameInput, save, skip);
+  article.append(nameForm);
+  tutorActions = nameForm;
+
+  nameForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const name = nameInput.value.trim();
+    if (!name) return;
+    rememberName(name);
+    inviteLesson(`Nice to meet you, ${name}!`);
+  });
+  skip.addEventListener('click', () => inviteLesson('Welcome!'));
+}
+
+function startTutor() {
+  const welcome = document.querySelector('#welcome');
+  if (studentName) {
+    welcome.textContent = `${localGreeting()} Ready for a short lesson? Pick a topic below.`;
+    offerLessons(welcome.parentElement);
+  } else {
+    welcome.textContent = `${localGreeting()} I'll be your Chinese opera tutor. What should I call you?`;
+    askForName(welcome.parentElement);
+  }
+}
+
+async function teach(question) {
+  const lessonActions = tutorActions;
+  lessonActions.querySelectorAll('button').forEach(button => { button.disabled = true; });
+  const answered = await ask(question);
+  if (tutorActions !== lessonActions) return;
+  if (answered) {
+    const article = appendMessage('Want to check what you learned? Try the quiz or choose another topic.', 'ai');
+    tutorActions.remove();
+    tutorActions = appendActions(article, [['Try the quiz', () => {
+      tutorActions.remove();
+      tutorActions = null;
+      startQuiz();
+    }], ...lessons.map(([label, prompt]) => [label, () => teach(prompt)])]);
+    messages.scrollTop = messages.scrollHeight;
+  } else {
+    lessonActions.querySelectorAll('button').forEach(button => { button.disabled = false; });
+  }
 }
 
 function startQuiz() {
@@ -106,6 +207,22 @@ function checkQuizAnswer(index) {
 
 async function ask(question) {
   appendMessage(question, 'user');
+  const nameIntroduction = /^(?:my name is|call me)\s+(.{1,50}?)\s*[!.]*$/i.exec(question);
+  if (nameIntroduction) {
+    rememberName(nameIntroduction[1].trim());
+    inviteLesson(`Nice to meet you, ${studentName}!`);
+    return;
+  }
+  if (/^(what(?: is|'s) my name|do you remember my name)[\s?.!]*$/i.test(question)) {
+    appendMessage(studentName ? `I remember you as ${studentName}.` : 'You haven’t told me your name yet. You can say “My name is …”.', 'ai');
+    messages.scrollTop = messages.scrollHeight;
+    return;
+  }
+  if (/^(forget|clear) my name[\s!.?]*$/i.test(question)) {
+    rememberName('');
+    inviteLesson('I’ve cleared your saved name.');
+    return;
+  }
   if (/^(quiz( me)?|start quiz)[\s!.?]*$/i.test(question)) {
     startQuiz();
     return;
@@ -119,7 +236,7 @@ async function ask(question) {
     return;
   }
   if (/^(hi|hello|hey)[\s!.?]*$/i.test(question)) {
-    appendMessage(localGreeting(), 'ai');
+    inviteLesson(localGreeting());
     messages.scrollTop = messages.scrollHeight;
     return;
   }
@@ -143,8 +260,10 @@ async function ask(question) {
       details.append(summary, trace);
       article.append(details);
     }
+    return !reply.abstained;
   } catch {
     appendMessage('I couldn’t load an answer. Please try again.', 'ai');
+    return false;
   } finally {
     buttons.forEach(button => { button.disabled = false; });
     messages.scrollTop = messages.scrollHeight;
@@ -163,3 +282,5 @@ form.addEventListener('submit', event => {
 document.querySelectorAll('.suggestions button').forEach(button => {
   button.addEventListener('click', () => ask(button.textContent));
 });
+
+startTutor();
