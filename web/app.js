@@ -1,7 +1,7 @@
 const messages = document.querySelector('#messages');
 const form = document.querySelector('#ask');
 const input = document.querySelector('#question');
-const buttons = document.querySelectorAll('button');
+const buttons = document.querySelectorAll('button:not(#mic)');
 const NAME_KEY = 'behind-the-mask.student-name';
 const lessons = [
   ['Face makeup', 'What does red makeup mean?'],
@@ -76,6 +76,7 @@ function appendMessage(text, speaker) {
   if (speaker === 'user') article.setAttribute('aria-label', 'You');
   paragraph.textContent = text;
   article.append(paragraph);
+  if (speaker === 'ai') chatVoice.addListen(article, paragraph);
   messages.append(article);
   return article;
 }
@@ -145,6 +146,7 @@ function askForName(article) {
 
 function startTutor() {
   const welcome = document.querySelector('#welcome');
+  chatVoice.addListen(welcome.parentElement, welcome);
   if (studentName) {
     welcome.textContent = `${localGreeting()} Ready for a short lesson? Pick a topic below.`;
     offerLessons(welcome.parentElement);
@@ -273,7 +275,8 @@ async function ask(question) {
 form.addEventListener('submit', event => {
   event.preventDefault();
   const question = input.value.trim();
-  if (question && !form.querySelector('button').disabled) {
+  if (question && !form.querySelector('button[type="submit"]').disabled) {
+    chatVoice.cancelDictation();
     form.reset();
     ask(question);
   }

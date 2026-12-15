@@ -117,8 +117,8 @@ button, input {
 
 button { background: #fff; padding: 7px 10px; cursor: pointer; }
 button:hover { background: #f3f1ed; }
-form button { color: #fff; background: var(--red); border-color: var(--red); }
-form button:hover { background: #72251f; }
+form button[type="submit"] { color: #fff; background: var(--red); border-color: var(--red); }
+form button[type="submit"]:hover { background: #72251f; }
 button:disabled { opacity: .65; cursor: wait; }
 .suggestions button { font-size: .85rem; }
 .message .suggestions { padding: 8px 0 0; }
@@ -144,3 +144,7 @@ input {
 }
 
 .name-form input { min-width: min(100%, 120px); }
+
+.listen { margin-top: 8px; font-size: .85rem; }
+.voice-status { margin: 0; padding: 0 14px 12px; font-size: .85rem; }
+.voice-status:empty { display: none; }
